@@ -1,0 +1,19 @@
+# Ignore runtime and swap files
+*.swp
+*.swo
+*.swm
+.DS_Store
+
+# Ignore user-specific and temporary folders
+node_modules/
+.vscode/
+.idea/
+*.log
+
+# Ignore Python virtual envs
+venv/
+.env
+.venv/
+
+# Ignore Neovim plugin manager files
+packer_compiled.lua
